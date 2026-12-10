@@ -16,6 +16,7 @@
 
 ### 제출 기록
 **1차 제출**
+
 Java: Scanner, System.out 사용
 - 메모리: 17968 KB
 - 시간: 162 ms
