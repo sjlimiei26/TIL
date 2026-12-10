@@ -22,5 +22,5 @@ Java: Scanner, System.out 사용
 - 시간: 170 ms
 
 Python:
-- 메모리:  KB
-- 시간: ms
+- 메모리: 13728 KB
+- 시간: 31 ms
