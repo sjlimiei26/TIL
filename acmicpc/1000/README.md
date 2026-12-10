@@ -16,6 +16,10 @@
 
 ### 제출 기록
 **1차 제출**
-Scanner, System.out 사용
+Java: Scanner, System.out 사용
 - 메모리: 17968 KB
 - 시간: 162 ms
+
+Python:
+- 메모리: 13728 KB
+- 시간: 31ms
